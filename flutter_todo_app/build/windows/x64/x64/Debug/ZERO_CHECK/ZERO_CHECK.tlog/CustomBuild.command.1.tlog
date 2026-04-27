@@ -1,0 +1,10 @@
+^C:\USERS\ГЬЯЛЦЕН\DOCUMENTS\HW52\FLUTTER_TODO_APP\BUILD\WINDOWS\X64\CMAKEFILES\165949A823FDA0E560D85E7947655A45\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/Гьялцен/Documents/hw52/flutter_todo_app/windows -BC:/Users/Гьялцен/Documents/hw52/flutter_todo_app/build/windows/x64 --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Гьялцен/Documents/hw52/flutter_todo_app/build/windows/x64/flutter_todo_app.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
